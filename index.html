@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="陈佳琳的个人作品集，收录品牌商单、游戏与应用、AI 创作和营销号作品。">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#101111">
+  <title>陈佳琳 · 个人作品集</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./portfolio.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#commercial">跳到作品</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>陈佳琳</span>
+      </a>
+      <nav aria-label="作品导航">
+        <a href="#commercial">品牌商单</a>
+        <a href="#product">游戏与应用</a>
+        <a href="#ai">AI 创作</a>
+        <a href="#channel">营销号</a>
+        <a href="#toolbox">AI 工具</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">陈佳琳<br>作品集<span>。</span></h1>
+        <p class="hero-description">内容策划、视频制作与 AI 创作。</p>
+        <div class="hero-actions">
+          <a class="primary-link" href="#commercial">浏览作品</a>
+          <a class="hero-text-link" href="#toolbox">查看 AI 工具</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <button type="button" class="hero-still hero-stage" data-work="channel-3" aria-label="播放演唱会大屏修复混剪">
+          <img src="./assets/cover/stage.webp" width="1080" height="920" alt="" fetchpriority="high">
+          <span class="hero-caption">演唱会大屏混剪</span>
+          <span class="play" aria-hidden="true"></span>
+        </button>
+        <button type="button" class="hero-still hero-inset" data-work="hungry-shark" aria-label="播放饥饿鲨玩法展示">
+          <img src="./assets/cover/hungry-shark.webp" width="800" height="500" alt="">
+          <span class="hero-caption">饥饿鲨玩法展示</span>
+          <span class="play" aria-hidden="true"></span>
+        </button>
+      </div>
+    </section>
+
+    <section id="commercial" class="commercial section">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <h2>品牌商单</h2>
+            <p class="role-summary"><strong>我负责</strong><span>选题、文字脚本、收集素材、配音、剪辑和发布</span></p>
+          </div>
+          <p>覆盖平台活动、美妆产品与文旅体验。</p>
+        </div>
+        <div id="commercial-grid" class="work-grid commercial-grid"></div>
+      </div>
+    </section>
+
+    <section id="product" class="product section">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <h2>游戏与应用</h2>
+            <p class="role-summary"><strong>我负责</strong><span>选题、文字脚本、收集素材、配音、剪辑和发布</span></p>
+          </div>
+          <p>用实录展示游戏玩法与应用功能。</p>
+        </div>
+        <div id="product-grid" class="work-grid product-grid"></div>
+      </div>
+    </section>
+
+    <section id="ai" class="ai section">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <h2>AI 创作</h2>
+            <p class="role-summary"><strong>我负责</strong><span>选题、文字脚本、收集素材、配音、剪辑和发布</span></p>
+          </div>
+        </div>
+        <div class="ai-layout">
+          <article class="ai-process" aria-labelledby="ai-process-title">
+            <h3 id="ai-process-title">图生视频</h3>
+            <p>用参考图确定主体和风格，把静态画面做成可剪辑的动态镜头。</p>
+            <ol class="process-list">
+              <li><strong>准备参考图</strong><span>明确主体、场景和构图。</span></li>
+              <li><strong>生成动态镜头</strong><span>用提示词描述动作、运镜和画面节奏。</span></li>
+              <li><strong>挑选与后期剪辑</strong><span>筛选生成片段，衔接镜头，调整节奏。</span></li>
+            </ol>
+          </article>
+          <div id="ai-case" class="ai-case"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="channel" class="channel section">
+      <div class="wrap">
+        <div class="section-heading channel-heading">
+          <div>
+            <h2>营销号作品</h2>
+            <p class="role-summary"><strong>我负责</strong><span>选题、文字脚本、收集素材、配音、剪辑和发布</span></p>
+            <p>每条作品附已打码的数据截图。</p>
+          </div>
+          <div class="sort">
+            <label class="visually-hidden" for="channel-sort">作品排序</label>
+            <select id="channel-sort">
+              <option value="featured">精选顺序</option>
+              <option value="likes">点赞从高到低</option>
+            </select>
+          </div>
+        </div>
+        <dl class="stat-list">
+          <div class="stat">
+            <dt>每月产出日常视频</dt>
+            <dd><strong>100+</strong> 条</dd>
+          </div>
+          <div class="stat">
+            <dt>每月产出商单</dt>
+            <dd><strong>8+</strong> 条</dd>
+          </div>
+          <div class="stat">
+            <dt>收录作品单条最高点赞</dt>
+            <dd><strong>54.1</strong> 万</dd>
+          </div>
+        </dl>
+        <div id="channel-grid" class="work-grid channel-grid"></div>
+      </div>
+    </section>
+
+    <section id="toolbox" class="toolbox section">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <h2>善用 AI 工具</h2>
+            <p class="role-summary"><strong>我负责</strong><span>选题、文字脚本、收集素材、配音、剪辑和发布</span></p>
+          </div>
+        </div>
+        <ul class="tool-grid">
+          <li class="tool-card">
+            <img src="./assets/icons/chatgpt.png" alt="" width="100" height="100" loading="lazy">
+            <div><h3>ChatGPT</h3><p>发散选题、梳理提纲、打磨脚本。</p></div>
+          </li>
+          <li class="tool-card">
+            <img src="./assets/icons/gemini.png" alt="" width="100" height="100" loading="lazy">
+            <div><h3>Gemini</h3><p>梳理参考资料、提炼素材要点。</p></div>
+          </li>
+          <li class="tool-card">
+            <img src="./assets/icons/jimeng.png" alt="" width="64" height="64" loading="lazy">
+            <div><h3>即梦 AI</h3><p>生成参考图，用图生视频制作镜头。</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>陈佳琳 · 个人作品集</span>
+      <a href="#top">回到顶部</a>
+    </div>
+  </footer>
+
+  <dialog id="viewer" class="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-header">
+      <div>
+        <p id="viewer-category" class="viewer-category"></p>
+        <h2 id="viewer-title"></h2>
+        <p class="role-summary viewer-role"><strong>我负责</strong><span>选题、文字脚本、收集素材、配音、剪辑和发布</span></p>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="viewer-close" aria-label="关闭作品" autofocus>×</button>
+      </form>
+    </div>
+    <div class="viewer-tabs" aria-label="预览方式">
+      <button type="button" id="video-tab" aria-controls="video-panel" aria-pressed="true">播放视频</button>
+      <button type="button" id="data-tab" aria-controls="data-panel" aria-pressed="false">查看数据</button>
+    </div>
+    <div class="viewer-body">
+      <div class="video-panel" id="video-panel">
+        <video id="player" controls playsinline preload="metadata"></video>
+        <a class="media-fallback" href="#" id="video-link" target="_blank" rel="noopener">在新窗口打开视频</a>
+      </div>
+      <div id="data-panel" class="data-panel" hidden>
+        <a class="data-zoom" id="data-link" href="#" target="_blank" rel="noopener">
+          <img id="data-image" width="1206" height="2622" alt="">
+          <span>查看原尺寸截图</span>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <template id="work-template">
+    <article class="work-card">
+      <button type="button" class="work-poster">
+        <img width="800" height="500" alt="" loading="lazy" decoding="async">
+        <span class="play" aria-hidden="true"></span>
+        <span class="duration" aria-hidden="true"></span>
+      </button>
+      <div class="card-copy">
+        <p class="card-type"></p>
+        <h3></h3>
+        <p class="card-description" hidden></p>
+        <div class="card-details" hidden>
+          <span class="likes"></span>
+          <button type="button" class="data-button">查看数据</button>
+        </div>
+      </div>
+    </article>
+  </template>
+</body>
+</html>
