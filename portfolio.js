@@ -20,6 +20,10 @@ const aiCase = {
 };
 
 const channel = [
+  { id: "management-layers", title: "大厂裁员为何先动管理层？", type: "职场议题解说", duration: "1:45", description: "围绕企业压缩管理层级，用办公画面和字幕解释中层岗位如何变化。" },
+  { id: "tesla-anniversary", title: "在特斯拉干满十年，员工会收到什么？", type: "商业热点解说", duration: "1:15", description: "从十周年纪念礼物切入，聊员工福利与留任。" },
+  { id: "giving-and-wages", title: "做公益还是先给员工涨工资？", type: "商业热点解说", duration: "1:43", description: "用访谈和现场素材串联企业做公益与员工福利的讨论。" },
+  { id: "screen-personality-edit", title: "从访谈到红毯｜人物卡点混剪", type: "人物卡点混剪", duration: "0:25", description: "把访谈、领奖和红毯片段剪在一起，用节奏切换串联不同场景。" },
   { id: "channel-11", title: "时代少年团的正缘", type: "人物混剪", duration: "0:46", likes: 54.1 },
   { id: "channel-4", title: "那些美好的女性凝视", type: "娱乐话题", duration: "0:30", likes: 28.4 },
   { id: "channel-5", title: "花少 5 为什么是旅行天花板", type: "综艺解说", duration: "0:44", likes: 20.1 },
@@ -85,7 +89,7 @@ function makeCard(work) {
 
 function renderChannel() {
   const ordered = sort.value === "likes"
-    ? [...channel].sort((first, second) => second.likes - first.likes)
+    ? [...channel].sort((first, second) => (second.likes ?? -1) - (first.likes ?? -1))
     : channel;
   channelGrid.replaceChildren(...ordered.map(makeCard));
 }
