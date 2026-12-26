@@ -7,8 +7,8 @@
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#101111">
   <title>内容创作与 AI 影像｜陈佳琳</title>
-  <link rel="stylesheet" href="./styles.css?v=2">
-  <script src="./portfolio.js?v=2" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=3">
+  <script src="./portfolio.js?v=3" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#toolbox">跳到作品内容</a>
@@ -38,17 +38,35 @@
           <a class="hero-text-link" href="#toolbox">查看 AI 工具</a>
         </div>
       </div>
-      <div class="hero-visual">
-        <button type="button" class="hero-still hero-stage" data-work="channel-3" aria-label="播放演唱会大屏修复混剪">
-          <img src="./assets/cover/stage.webp" width="1080" height="920" alt="" fetchpriority="high">
-          <span class="hero-caption">演唱会大屏混剪</span>
-          <span class="play" aria-hidden="true"></span>
-        </button>
-        <button type="button" class="hero-still hero-inset" data-work="hungry-shark" aria-label="播放饥饿鲨玩法展示">
-          <img src="./assets/cover/hungry-shark.webp" width="800" height="500" alt="">
-          <span class="hero-caption">饥饿鲨玩法展示</span>
-          <span class="play" aria-hidden="true"></span>
-        </button>
+      <div class="hero-feature">
+        <div class="hero-switch" role="group" aria-label="切换首页作品">
+          <button type="button" aria-controls="hero-topics" aria-pressed="true">热点与文旅</button>
+          <button type="button" aria-controls="hero-edits" aria-pressed="false">人物与舞台</button>
+        </div>
+        <div class="hero-visual" id="hero-topics">
+          <button type="button" class="hero-still hero-stage" data-work="giving-and-wages" aria-label="播放做公益还是先给员工涨工资？">
+            <img src="./assets/cover/giving-and-wages.webp" width="800" height="500" alt="" fetchpriority="high">
+            <span class="hero-caption">做公益还是先给员工涨工资？</span>
+            <span class="play" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="hero-still hero-inset" data-work="sandu" aria-label="播放三渡文旅｜漂流体验">
+            <img src="./assets/cover/sandu.webp" width="800" height="500" alt="">
+            <span class="hero-caption">三渡文旅｜漂流体验</span>
+            <span class="play" aria-hidden="true"></span>
+          </button>
+        </div>
+        <div class="hero-visual" id="hero-edits" hidden>
+          <button type="button" class="hero-still hero-stage" data-work="screen-personality-edit" aria-label="播放从访谈到红毯｜人物卡点混剪">
+            <img src="./assets/cover/screen-personality-edit.webp" width="800" height="500" alt="" loading="lazy">
+            <span class="hero-caption">从访谈到红毯｜人物卡点混剪</span>
+            <span class="play" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="hero-still hero-inset" data-work="channel-3" aria-label="播放演唱会大屏修复混剪">
+            <img src="./assets/cover/stage.webp" width="1080" height="920" alt="" loading="lazy">
+            <span class="hero-caption">演唱会大屏修复混剪</span>
+            <span class="play" aria-hidden="true"></span>
+          </button>
+        </div>
       </div>
     </section>
 

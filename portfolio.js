@@ -44,6 +44,7 @@ const productGrid = document.querySelector("#product-grid");
 const aiCaseContainer = document.querySelector("#ai-case");
 const channelGrid = document.querySelector("#channel-grid");
 const sort = document.querySelector("#channel-sort");
+const heroSwitch = document.querySelector(".hero-switch");
 
 const viewer = document.querySelector("#viewer");
 const viewerTitle = document.querySelector("#viewer-title");
@@ -153,6 +154,16 @@ viewer.addEventListener("close", () => {
 
 videoTab.addEventListener("click", () => showMode("video"));
 dataTab.addEventListener("click", () => showMode("data"));
+heroSwitch.addEventListener("click", (event) => {
+  const selectedButton = event.target.closest("button[aria-controls]");
+  if (!selectedButton) return;
+
+  for (const button of heroSwitch.querySelectorAll("button[aria-controls]")) {
+    const isSelected = button === selectedButton;
+    button.setAttribute("aria-pressed", String(isSelected));
+    document.getElementById(button.getAttribute("aria-controls")).hidden = !isSelected;
+  }
+});
 sort.addEventListener("change", renderChannel);
 commercialGrid.append(...commercial.map(makeCard));
 productGrid.append(...products.map(makeCard));
